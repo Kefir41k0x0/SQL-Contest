@@ -90,7 +90,13 @@ FROM
 WHERE s.city = c.city;
 
 --15
-
+SELECT t_1.cnum, t_2.cnum
+FROM 
+	(SELECT cnum, snum FROM ord) t_1 JOIN
+	(SELECT cnum, snum FROM ord) t_2
+	USING(snum)
+WHERE t_1.cnum > t_2.cnum
+GROUP BY t_1.cnum, t_2.cnum
 
 --16
 SELECT cname 
