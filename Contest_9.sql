@@ -2,7 +2,8 @@
 SELECT cname
 FROM 
 	cust JOIN sal
-	USING(snum);
+	USING(snum)
+WHERE sname = 'Peel';
 
 --2
 SELECT rating, cname
